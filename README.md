@@ -4,8 +4,7 @@ Cleans 9,994 US retail sales records, loads them into HDFS, answers two business
 questions, and compares query times in Hive (MapReduce) and Spark SQL on a
 Google Cloud Hadoop/Spark cluster.
 
-Completed in Spring 2021 for my Master's course ADTA 5240: Harvesting, Storing,
-and Retrieving Data.
+Harvesting, Storing, and Retrieving Data.
 
 **Tools:** Apache Hadoop (HDFS), Hive, Spark SQL, Google Cloud, Excel, OpenRefine
 
